@@ -14,7 +14,7 @@ export default function Sidebar() {
   const isActive = (path: string) => pathname === path ? 'bg-blue-600 text-white shadow-md' : 'text-gray-400 hover:bg-gray-800 hover:text-white';
 
   return (
-    <div className="w-64 bg-gray-900 min-h-screen p-4 flex flex-col fixed left-0 top-0 bottom-0 overflow-y-auto">
+    <div className="w-64 bg-gray-900 min-h-screen p-4 flex flex-col fixed left-0 top-0 bottom-0 overflow-y-auto z-[999] border-r border-gray-800 shadow-2xl">
       <div className="mb-8 mt-4 text-center">
         <h1 className="text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-yellow-400 tracking-tighter italic">DASHBOARD LAPORAN</h1>
         <p className="text-[10px] font-bold text-gray-500 uppercase tracking-widest mt-1">Data Analytics</p>
