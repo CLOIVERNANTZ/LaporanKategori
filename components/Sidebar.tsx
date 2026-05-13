@@ -37,7 +37,7 @@ export default function Sidebar() {
               <Link href="/uncategorized" className={`flex items-center gap-3 p-3 rounded-xl font-bold text-sm transition-all ${isActive('/uncategorized')}`}>
                 🎯 Data Belum Terkategori
               </Link>
-              <Link href="/master-data" className={`flex items-center gap-3 p-3 rounded-xl font-bold text-sm transition-all ${isActive('/master-data')}`}>
+              <Link href="/master" className={`flex items-center gap-3 p-3 rounded-xl font-bold text-sm transition-all ${isActive('/master-data')}`}>
                 ⚙️ Master Kategori
               </Link>
               <Link href="/data" className={`flex items-center gap-3 p-3 rounded-xl font-bold text-sm transition-all ${isActive('/data')}`}>
