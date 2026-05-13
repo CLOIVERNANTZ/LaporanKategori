@@ -1,13 +1,18 @@
-import './globals.css';
+import React from 'react';
 import Sidebar from '@/components/Sidebar';
+import './globals.css'; // Sesuaikan dengan path CSS Anda
 
-export default function RootLayout({ children }) {
+export const metadata = {
+  title: 'DASHBOARD ANALISA',
+  description: 'Dashboard Penjualan',
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="id">
       <body className="flex bg-gray-50 min-h-screen">
         <Sidebar />
-        {/* Margin Left 64 (w-64) agar konten tidak tertutup Sidebar yang fixed */}
-        <main className="flex-1 ml-64 overflow-x-hidden">
+        <main className="flex-1 overflow-x-hidden">
           {children}
         </main>
       </body>
